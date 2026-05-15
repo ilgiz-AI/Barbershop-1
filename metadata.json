@@ -1,0 +1,6 @@
+{
+  "name": "Особняк Барбершоп Москва",
+  "description": "Премиальный мужской барбершоп в самом сердце Москвы. Традиции, стиль и исключительный сервис.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
